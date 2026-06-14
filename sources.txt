@@ -1,0 +1,11 @@
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\infrastructure\Main.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\domain\model\CuentaSolidaria.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\domain\model\KitAuxilio.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\domain\model\Persona.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\domain\model\Proyecto.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\usecases\emergencia\DonanteActivo.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\usecases\emergencia\FinanciarDespliegueContext.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\usecases\emergencia\FondoLogistico.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\usecases\recuperacion\CoInversor.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\usecases\recuperacion\EmprendedorDamnificado.java
+C:\Users\sitiouno\Documents\PROMIFAD\src\main\java\com\hospital\promifad\usecases\recuperacion\OtorgarMicrocreditoContext.java
